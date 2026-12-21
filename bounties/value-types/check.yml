@@ -1,0 +1,5 @@
+name: Convert option values with `type`
+module: src/argvine/parser.py
+base: 0cc620c
+steps:
+  - run: python check.py value-types

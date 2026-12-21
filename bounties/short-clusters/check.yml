@@ -1,0 +1,5 @@
+name: Short options written together
+module: src/argvine/parser.py
+base: 0cc620c
+steps:
+  - run: python check.py short-clusters

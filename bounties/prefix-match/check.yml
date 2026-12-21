@@ -1,0 +1,5 @@
+name: Accept unique prefixes of long option names
+module: src/argvine/parser.py
+base: 0cc620c
+steps:
+  - run: python check.py prefix-match

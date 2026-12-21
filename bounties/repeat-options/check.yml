@@ -1,0 +1,5 @@
+name: Options that can be given more than once
+module: src/argvine/parser.py
+base: 0cc620c
+steps:
+  - run: python check.py repeat-options

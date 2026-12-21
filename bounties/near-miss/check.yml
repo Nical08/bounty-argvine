@@ -1,0 +1,5 @@
+name: Suggest the closest option for a mistyped name
+module: src/argvine/parser.py
+base: 0cc620c
+steps:
+  - run: python check.py near-miss

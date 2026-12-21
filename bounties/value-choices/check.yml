@@ -1,0 +1,5 @@
+name: Restrict an option to a set of choices
+module: src/argvine/parser.py
+base: 0cc620c
+steps:
+  - run: python check.py value-choices
